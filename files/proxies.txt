@@ -1,0 +1,2 @@
+Формат:
+login:password@ip:port
