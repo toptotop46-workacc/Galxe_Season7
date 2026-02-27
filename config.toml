@@ -1,0 +1,38 @@
+WAIT_BETWEEN_ACCOUNTS = [0, 0]
+MAX_TRIES = 3
+
+# Only one of this needed
+TWO_CAPTCHA_API_KEY = ""
+CAP_SOLVER_API_KEY = ""
+
+THREADS_NUM = 1
+DISABLE_SSL = true
+
+CHECKER_UPDATE_STORAGE = false
+
+UPDATE_STORAGE_ACCOUNT_INFO = true
+SKIP_FIRST_ACCOUNTS = 0
+RANDOM_ORDER = true
+
+FAKE_TWITTER = true
+FORCE_LINK_EMAIL = false
+
+GALXE_CAMPAIGN_IDS = ["GCpq5tYXus"]
+HIDE_UNSUPPORTED = false
+
+WAIT_BETWEEN_TASKS = [5, 10]
+
+# Spaces aliases to track all points
+SPACES_STATS = []
+
+[RPCs]
+Ethereum = 'https://rpc.ankr.com/eth'
+Optimism = 'https://mainnet.optimism.io'
+BSC = 'https://rpc.ankr.com/bsc'
+Polygon = 'https://polygon-bor.publicnode.com'
+Arbitrum = 'https://arb1.arbitrum.io/rpc'
+Avalanche = 'https://avalanche-c-chain.publicnode.com'
+Base = 'https://mainnet.base.org'
+Scroll = 'https://1rpc.io/scroll'
+Gravity = 'https://rpc.gravity.xyz'
+Soneium = 'https://soneium-rpc.publicnode.com'
